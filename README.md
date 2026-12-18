@@ -1,16 +1,17 @@
-## Hi there 👋
+# Morning, I'm Gonzalez8768 🛠️
 
-<!--
-**Gonzalez8768/Gonzalez8768** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Code and coffee. iOS developer.
 
-Here are some ideas to get you started:
+> Morning! Debugging something, probably · Computer engineering student · Lua 🍕 🧩
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💬 Ask me about debugging
+- 🎯 Interested in CLI design and type systems
+- 🔭 Currently building a notes app
+- Python & Django
+- Swift
+- R
+- Swift & iOS
+- OCaml
+- Bash
+
+_Have a good one!_
